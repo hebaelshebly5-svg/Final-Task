@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="بحث تعليمي عن Google Drive وخدمات التخزين السحابي">
+    <title>Google Drive | خدمة التخزين السحابي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="القائمة الرئيسية">
+            <a class="brand" href="#home" aria-label="العودة إلى الصفحة الرئيسية">
+                <span class="brand-mark">G</span>
+                <span>Google Drive</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#intro">مقدمة</a></li>
+                <li><a href="#features">المميزات</a></li>
+                <li><a href="#how">طريقة الاستخدام</a></li>
+                <li><a href="#comparison">مقارنة</a></li>
+                <li><a href="#references">المراجع</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">بحث في تطبيقات الإنترنت</span>
+                    <h1>Google Drive<br><span>خدمة التخزين السحابي</span></h1>
+                    <p class="hero-text">
+                        تعرّف على طريقة حفظ الملفات والوصول إليها ومشاركتها عبر الإنترنت
+                        بسهولة، من خلال واحدة من أشهر خدمات التخزين السحابي.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#intro">ابدأ القراءة</a>
+                        <button class="button button-light" id="welcomeBtn" type="button">رسالة ترحيب</button>
+                    </div>
+                    <p id="welcomeMessage" class="welcome-message" role="status" aria-live="polite"></p>
+                </div>
+                <div class="hero-art">
+                    <img src="images/cloud-storage.svg" alt="رسم توضيحي للتخزين السحابي والملفات">
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="intro">
+            <div class="section-heading">
+                <span class="section-kicker">01 / Introduction</span>
+                <h2>مقدمة عن Google Drive</h2>
+                <p>ما المقصود بالتخزين السحابي؟</p>
+            </div>
+            <div class="intro-card">
+                <div>
+                    <p>
+                        <strong>Google Drive</strong> هو أحد تطبيقات Google التي تتيح للمستخدم
+                        تخزين الملفات على الإنترنت بدلًا من الاعتماد على ذاكرة جهاز واحد فقط.
+                        ويمكن حفظ المستندات والصور وملفات PDF وغيرها، ثم الوصول إليها من
+                        الأجهزة المختلفة عند الاتصال بالإنترنت وتسجيل الدخول إلى الحساب.
+                    </p>
+                    <p>
+                        كما يساعد التطبيق على مشاركة الملفات مع الآخرين والتعاون في العمل
+                        على المستندات والعروض وجداول البيانات، مع إمكانية تحديد صلاحيات
+                        الوصول مثل المشاهدة أو التعليق أو التعديل.
+                    </p>
+                </div>
+                <div class="fact-box">
+                    <span class="fact-icon">☁</span>
+                    <h3>Cloud Storage</h3>
+                    <p>تخزين الملفات على خوادم متصلة بالإنترنت للوصول إليها عند الحاجة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="features">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">02 / Features</span>
+                    <h2>أهم مميزات Google Drive</h2>
+                    <p>مجموعة من الأدوات التي تجعل إدارة الملفات أسهل.</p>
+                </div>
+                <div class="cards-grid">
+                    <article class="feature-card">
+                        <span class="card-icon">📁</span>
+                        <h3>حفظ الملفات</h3>
+                        <p>يساعد على حفظ أنواع مختلفة من الملفات وتنظيمها داخل مجلدات.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="card-icon">🔗</span>
+                        <h3>مشاركة سهلة</h3>
+                        <p>يمكن مشاركة ملف أو مجلد مع أشخاص آخرين وتحديد نوع الإذن الممنوح لهم.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="card-icon">💻</span>
+                        <h3>الوصول من أجهزة متعددة</h3>
+                        <p>يمكن فتح الملفات من الهاتف أو الكمبيوتر أو الجهاز اللوحي.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="card-icon">👥</span>
+                        <h3>التعاون</h3>
+                        <p>يستطيع أكثر من شخص التعاون على المستندات المتوافقة في الوقت نفسه.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="how">
+            <div class="section-heading">
+                <span class="section-kicker">03 / How to use</span>
+                <h2>كيفية استخدام Google Drive</h2>
+                <p>خطوات أساسية للبدء في استخدام الخدمة.</p>
+            </div>
+            <div class="steps-layout">
+                <img class="steps-image" src="images/files-workflow.svg" alt="رسم يوضح تنظيم الملفات ومشاركتها">
+                <ol class="steps-list">
+                    <li><span>1</span><div><h3>تسجيل الدخول</h3><p>افتح Google Drive وسجّل الدخول باستخدام حساب Google.</p></div></li>
+                    <li><span>2</span><div><h3>رفع الملفات</h3><p>اختر تحميل ملف أو مجلد لإضافة المحتوى من جهازك.</p></div></li>
+                    <li><span>3</span><div><h3>تنظيم المحتوى</h3><p>أنشئ مجلدات وامنح الملفات أسماء واضحة لتسهيل العثور عليها.</p></div></li>
+                    <li><span>4</span><div><h3>المشاركة</h3><p>استخدم خيار المشاركة وحدد الأشخاص والصلاحيات المناسبة.</p></div></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="comparison">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">04 / Summary</span>
+                    <h2>المميزات والتحديات</h2>
+                    <p>نظرة مختصرة تساعد على فهم الخدمة بصورة متوازنة.</p>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr><th>وجه المقارنة</th><th>التوضيح</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>سهولة الوصول</td><td>إمكانية الوصول إلى الملفات من أجهزة مختلفة عبر الإنترنت.</td></tr>
+                            <tr><td>التعاون</td><td>مشاركة الملفات والعمل المشترك على المستندات.</td></tr>
+                            <tr><td>الاتصال بالإنترنت</td><td>تحتاج معظم وظائف الخدمة إلى اتصال بالإنترنت، مع توافر بعض خيارات العمل دون اتصال عند إعدادها مسبقًا.</td></tr>
+                            <tr><td>السعة التخزينية</td><td>المساحة المتاحة محدودة بحسب نوع الحساب والخطة، وقد تكون مشتركة مع خدمات Google أخرى.</td></tr>
+                            <tr><td>الخصوصية</td><td>من المهم مراجعة إعدادات المشاركة وعدم إتاحة الملفات إلا للأشخاص المقصودين.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note-box">
+                    <strong>نصيحة:</strong> قبل مشاركة أي ملف، راجع صلاحيات الوصول وتأكد من اختيار
+                    الأشخاص المناسبين ونوع الإذن الصحيح.
+                </div>
+            </div>
+        </section>
+
+        <section class="section container conclusion">
+            <div class="conclusion-content">
+                <span class="section-kicker">05 / Conclusion</span>
+                <h2>الخاتمة</h2>
+                <p>
+                    أصبح التخزين السحابي جزءًا مهمًا من استخدام الإنترنت؛ فهو يسهّل حفظ
+                    الملفات وتنظيمها ومشاركتها. ويُعد Google Drive مثالًا على هذه الخدمات،
+                    ويمكن الاستفادة منه في الدراسة والعمل، مع ضرورة الاهتمام بأمان الحساب
+                    وخصوصية الملفات.
+                </p>
+            </div>
+            <div class="conclusion-mark">✓</div>
+        </section>
+    </main>
+
+    <footer class="footer" id="references">
+        <div class="container footer-content">
+            <div>
+                <h2>المراجع</h2>
+                <p>تم إعداد هذه الصفحة لأغراض تعليمية عن خدمات التخزين السحابي.</p>
+                <ul class="references">
+                    <li><a href="https://www.google.com/drive/" target="_blank" rel="noopener noreferrer">الموقع الرسمي لـ Google Drive</a></li>
+                    <li><a href="https://support.google.com/drive/" target="_blank" rel="noopener noreferrer">مركز مساعدة Google Drive</a></li>
+                </ul>
+            </div>
+            <p class="copyright">Final Task – HTML, CSS &amp; JavaScript</p>
+        </div>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="تغيير مظهر الصفحة">◐ <span>تغيير المظهر</span></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
